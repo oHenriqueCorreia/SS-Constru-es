@@ -1,0 +1,60 @@
+.credibility {
+  background-color: var(--color-bg-light);
+  padding: 80px 5%;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  text-align: center;
+}
+
+.statItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  background-color: rgba(255, 255, 255, 0.02);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: var(--transition);
+}
+
+.statItem:hover {
+  transform: translateY(-5px);
+  border-color: rgba(212, 175, 55, 0.3);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.number {
+  font-family: var(--font-heading);
+  font-size: 4.5rem;
+  font-weight: 800;
+  color: var(--color-gold);
+  line-height: 1;
+  margin-bottom: 15px;
+  text-shadow: 0 4px 15px rgba(212, 175, 55, 0.2);
+}
+
+.label {
+  color: var(--color-text-muted);
+  font-size: 1.1rem;
+  font-weight: 500;
+  max-width: 250px;
+}
+
+@media (max-width: 992px) {
+  .number {
+    font-size: 3.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}

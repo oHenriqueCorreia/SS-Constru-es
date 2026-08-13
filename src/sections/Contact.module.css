@@ -1,0 +1,223 @@
+.contactSection {
+  background-color: var(--color-bg-light);
+  position: relative;
+  padding-bottom: 150px;
+}
+
+.preFooter {
+  padding: 80px 0;
+  background-color: var(--color-bg);
+  margin-bottom: 80px;
+}
+
+.ctaBox {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(10, 10, 10, 0.9) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 8px;
+  padding: 60px 40px;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.ctaTitle {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: var(--color-text);
+}
+
+.ctaDesc {
+  color: var(--color-text-muted);
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.ctaBtn {
+  display: inline-block;
+  background-color: var(--color-gold);
+  color: var(--color-bg);
+  padding: 15px 40px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  transition: var(--transition);
+}
+
+.ctaBtn:hover {
+  background-color: var(--color-gold-hover);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3);
+}
+
+.contactWrapper {
+  display: flex;
+  gap: 60px;
+}
+
+.contactInfo {
+  flex: 1;
+}
+
+.infoList {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  margin-top: 40px;
+}
+
+.infoItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.icon {
+  color: var(--color-gold);
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.infoItem h4 {
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+
+.infoItem p {
+  color: var(--color-text-muted);
+  font-size: 1rem;
+}
+
+.contactFormWrapper {
+  flex: 1.2;
+  background-color: var(--color-bg);
+  padding: 40px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.formRow {
+  display: flex;
+  gap: 20px;
+}
+
+.formRow > div {
+  flex: 1;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.inputGroup label {
+  font-size: 0.9rem;
+  color: var(--color-text);
+  font-weight: 500;
+}
+
+.inputGroup input,
+.inputGroup select,
+.inputGroup textarea {
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--color-text);
+  padding: 15px;
+  border-radius: 4px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+.inputGroup select {
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  background-size: 15px;
+}
+
+.inputGroup select option {
+  background-color: var(--color-bg-light);
+  color: var(--color-text);
+}
+
+.inputGroup input:focus,
+.inputGroup select:focus,
+.inputGroup textarea:focus {
+  outline: none;
+  border-color: var(--color-gold);
+  background-color: rgba(212, 175, 55, 0.05);
+}
+
+.submitBtn {
+  background-color: var(--color-gold);
+  color: var(--color-bg);
+  padding: 15px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 1.05rem;
+  margin-top: 10px;
+  text-transform: uppercase;
+  transition: var(--transition);
+}
+
+.submitBtn:hover {
+  background-color: var(--color-gold-hover);
+  box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+}
+
+@media (max-width: 992px) {
+  .contactWrapper {
+    flex-direction: column;
+  }
+  
+  .ctaTitle {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .contactSection {
+    padding-bottom: 100px;
+  }
+  
+  .preFooter {
+    margin-bottom: 60px;
+  }
+  
+  .formRow {
+    flex-direction: column;
+  }
+  
+  .contactFormWrapper {
+    padding: 25px 20px;
+  }
+  
+  .ctaBox {
+    padding: 40px 20px;
+  }
+  
+  .ctaTitle {
+    font-size: 1.75rem;
+  }
+  
+  .ctaDesc {
+    font-size: 1rem;
+    margin-bottom: 30px;
+  }
+  
+  .ctaBtn {
+    padding: 12px 24px;
+    font-size: 1rem;
+  }
+}
